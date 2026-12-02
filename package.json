@@ -1,7 +1,7 @@
 {
 	"name": "@lifi/design-system-core",
 	"version": "0.0.0",
-	"packageManager": "pnpm@9.15.9",
+	"packageManager": "pnpm@12.26.0",
 	"private": true,
 	"type": "module",
 	"description": "LI.FI core design system, distributed as a shadcn registry.",
@@ -32,11 +32,6 @@
 		"react-dom": "^19.1.0",
 		"tailwind-merge": "^3.3.1",
 		"tw-animate-css": "^1.3.6"
-	},
-	"pnpm": {
-		"onlyBuiltDependencies": [
-			"esbuild"
-		]
 	},
 	"devDependencies": {
 		"@biomejs/biome": "2.4.16",
