@@ -123,7 +123,7 @@ registry/
   core/                    # @core sources
     ui/                    #   registry:ui, single-file primitives
     components/            #   registry:component
-    lib/                   #   registry:lib (cn)
+    lib/                   #   registry:lib (cn, story helpers)
     styles/
       style-default.css    #   the default style: cn-* mapped to utilities
   jumper/                  # @jumper sources
@@ -132,6 +132,7 @@ registry/
       style-default.css    #   jumper's structural deltas
 scripts/
   build-registry.mjs       # builds one namespace into the default and customize forms
+  story-items.ts           # derives the <name>-stories items from the core story files
 .storybook/                # preview, not distributed
 ```
 
@@ -152,6 +153,23 @@ Autodocs is on for every component, and each story's docs description names the 
 ### Visual regression
 
 Chromatic runs in CI on every push and bills per snapshot, so snapshots are off by default (`chromatic.disableSnapshot` in `.storybook/preview.tsx`). Each component gets one `Overview` story that composes its variants, sizes, and states in one frame and opts in with the `snapshot` parameter; in light and dark, that regresses the whole component. The Design Tokens swatches opt in with `themeSnapshot`, the one story captured across every theme, so a changed token value is caught there.
+
+### Stories in an app
+
+A core component's stories ship as an opt-in item, `<name>-stories`, so an app shows and tests them in its own Storybook. `scripts/story-items.ts` derives the items from the story files at build time, so the manifest doesn't list them. Each stories item:
+
+- installs its component and the components the stories render, through `registryDependencies`,
+- lands next to the component, so the story's relative imports resolve,
+- uses the story helpers `story-modes` and `story-interactions` in `registry/core/lib`, which install into the app's `lib` alias. To keep them with the app's other registry files, point that alias at the same folder as `ui`, for example `@/designSystem/lib`.
+
+`shadcn add @core/<name>` never installs a story. Install the component and its stories together, or every stories item at once:
+
+```bash
+pnpm dlx shadcn@latest add @perps/button-stories   # button.tsx and button.stories.tsx
+pnpm dlx shadcn@latest add @perps/stories          # every core component with its stories
+```
+
+A story imports only from its own folder, `@/registry/core/...`, or npm packages, never from `.storybook/`. `.storybook/story-distribution.test.ts` fails when a story has no owning component or imports a file that no registry item ships. Brand stories stay in this repo.
 
 ## Figma
 

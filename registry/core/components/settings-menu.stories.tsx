@@ -1,8 +1,8 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { useState } from "react";
 import { expect, screen, waitFor } from "storybook/test";
-import { hover } from "@/.storybook/interactions";
-import { snapshot } from "@/.storybook/modes";
+import { hover } from "@/registry/core/lib/story-interactions";
+import { snapshot } from "@/registry/core/lib/story-modes";
 import { Button } from "@/registry/core/ui/button";
 import { RadioGroup } from "@/registry/core/ui/radio-group";
 import { TooltipProvider } from "@/registry/core/ui/tooltip";

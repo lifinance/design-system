@@ -2,7 +2,7 @@ import { RiAddLine } from "@remixicon/react";
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import * as React from "react";
 import { expect, fn } from "storybook/test";
-import { snapshot } from "@/.storybook/modes";
+import { snapshot } from "@/registry/core/lib/story-modes";
 import { Button } from "./button";
 
 const meta = {

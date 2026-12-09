@@ -1,7 +1,7 @@
 import { RiCalendarLine } from "@remixicon/react";
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect, screen, waitFor } from "storybook/test";
-import { snapshot } from "@/.storybook/modes";
+import { snapshot } from "@/registry/core/lib/story-modes";
 import { Avatar, AvatarFallback, AvatarImage } from "./avatar";
 import { HoverCard, HoverCardContent, HoverCardTrigger } from "./hover-card";
 

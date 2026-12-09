@@ -23,13 +23,8 @@ export type { Theme };
 export const themes = deriveThemes(manifests);
 
 // Chromatic opt-ins. The preview disables snapshots globally; a story opts in
-// by setting one of these as its chromatic parameter.
-
-// One frame in light and dark.
-export const snapshot = {
-	disableSnapshot: false,
-	modes: { light: { mode: "light" }, dark: { mode: "dark" } },
-};
+// by setting one of these as its chromatic parameter. The light and dark
+// opt-in, `snapshot`, ships with the stories in registry/core/lib/story-modes.ts.
 
 // One frame in every overridden theme and mode.
 export const themeSnapshot = {

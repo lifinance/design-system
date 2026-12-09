@@ -9,7 +9,7 @@ import {
 } from "@remixicon/react";
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect, fn, waitFor } from "storybook/test";
-import { snapshot } from "@/.storybook/modes";
+import { snapshot } from "@/registry/core/lib/story-modes";
 import { ToggleGroup, ToggleGroupItem } from "./toggle-group";
 
 const meta = {

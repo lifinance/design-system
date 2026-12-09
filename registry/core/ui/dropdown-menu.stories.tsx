@@ -12,8 +12,8 @@ import {
 	pressUntil,
 	waitForFocusWithin,
 	withDelayedKeyboardHandover,
-} from "@/.storybook/interactions";
-import { snapshot } from "@/.storybook/modes";
+} from "@/registry/core/lib/story-interactions";
+import { snapshot } from "@/registry/core/lib/story-modes";
 import { Button } from "./button";
 import {
 	DropdownMenu,

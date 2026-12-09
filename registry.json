@@ -897,6 +897,31 @@
 			]
 		},
 		{
+			"name": "story-modes",
+			"type": "registry:lib",
+			"title": "Story Modes",
+			"description": "The Chromatic parameter that captures a story in light and dark mode.",
+			"files": [
+				{
+					"path": "registry/core/lib/story-modes.ts",
+					"type": "registry:lib"
+				}
+			]
+		},
+		{
+			"name": "story-interactions",
+			"type": "registry:lib",
+			"title": "Story Interactions",
+			"description": "Helpers for story interaction tests: wait for focus, press keys until a condition holds, and hover an element.",
+			"devDependencies": ["@vitest/browser-playwright", "storybook", "vitest"],
+			"files": [
+				{
+					"path": "registry/core/lib/story-interactions.ts",
+					"type": "registry:lib"
+				}
+			]
+		},
+		{
 			"name": "sidebar",
 			"type": "registry:ui",
 			"title": "Sidebar",
