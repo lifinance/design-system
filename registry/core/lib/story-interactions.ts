@@ -1,3 +1,5 @@
+// Types the Playwright CDP session that `hover` drives.
+import type {} from "@vitest/browser-playwright";
 import type { UserEventObject } from "storybook/test";
 import { expect, waitFor } from "storybook/test";
 

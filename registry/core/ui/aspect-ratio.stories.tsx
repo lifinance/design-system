@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import { snapshot } from "@/.storybook/modes";
+import { snapshot } from "@/registry/core/lib/story-modes";
 import { AspectRatio } from "./aspect-ratio";
 
 const IMAGE = "https://github.com/shadcn.png";

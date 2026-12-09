@@ -5,7 +5,7 @@ import {
 	waitForFocusWithin,
 	withDelayedFocus,
 	withDelayedKeyboardHandover,
-} from "@/.storybook/interactions";
+} from "@/registry/core/lib/story-interactions";
 import { Field, FieldLabel } from "./field";
 import {
 	Select,

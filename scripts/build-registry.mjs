@@ -14,6 +14,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { createStyleMap, transformStyle } from "shadcn/utils";
 import { twMerge } from "tailwind-merge";
+import { storyItems } from "./story-items.ts";
 
 const [, , manifestPath, namespace, output] = process.argv;
 if (!manifestPath || !namespace || !output) {
@@ -40,6 +41,9 @@ const stateVariantCss = Object.fromEntries(
 // cross-deps rescope @core/* to @<ns>/* so each namespace is self-contained; a theme
 // keeps @core/tokens because a brand palette extends core's.
 const core = JSON.parse(read("registry.json"));
+// The stories of the core components ship as opt-in items, derived from the
+// story files rather than listed in the manifest.
+core.items.push(...storyItems(ROOT, core.items));
 const manifest = JSON.parse(read(manifestPath));
 
 const rescope = (item) =>

@@ -1,7 +1,7 @@
 import { RiDeleteBinLine, RiWalletLine } from "@remixicon/react";
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect, screen, waitFor, within } from "storybook/test";
-import { snapshot } from "@/.storybook/modes";
+import { snapshot } from "@/registry/core/lib/story-modes";
 import {
 	AlertDialog,
 	AlertDialogAction,

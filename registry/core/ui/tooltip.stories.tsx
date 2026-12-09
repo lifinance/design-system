@@ -2,8 +2,11 @@ import { RiInformationLine, RiSaveLine } from "@remixicon/react";
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import * as React from "react";
 import { expect, screen, waitFor } from "storybook/test";
-import { pressUntil, waitForFocusWithin } from "@/.storybook/interactions";
-import { snapshot } from "@/.storybook/modes";
+import {
+	pressUntil,
+	waitForFocusWithin,
+} from "@/registry/core/lib/story-interactions";
+import { snapshot } from "@/registry/core/lib/story-modes";
 import { Button } from "./button";
 import {
 	Popover,

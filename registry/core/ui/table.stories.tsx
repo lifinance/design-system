@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect } from "storybook/test";
-import { snapshot } from "@/.storybook/modes";
+import { snapshot } from "@/registry/core/lib/story-modes";
 import {
 	Table,
 	TableBody,

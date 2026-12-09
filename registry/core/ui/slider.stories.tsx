@@ -1,7 +1,7 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect, fn, waitFor } from "storybook/test";
-import { hover } from "@/.storybook/interactions";
-import { snapshot } from "@/.storybook/modes";
+import { hover } from "@/registry/core/lib/story-interactions";
+import { snapshot } from "@/registry/core/lib/story-modes";
 import { Field, FieldLabel } from "./field";
 import { Slider } from "./slider";
 

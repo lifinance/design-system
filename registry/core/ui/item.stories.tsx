@@ -6,7 +6,7 @@ import {
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { type ComponentProps, Fragment } from "react";
 import { expect } from "storybook/test";
-import { snapshot } from "@/.storybook/modes";
+import { snapshot } from "@/registry/core/lib/story-modes";
 import { Avatar, AvatarFallback, AvatarGroup, AvatarImage } from "./avatar";
 import { Badge } from "./badge";
 import { Button } from "./button";
